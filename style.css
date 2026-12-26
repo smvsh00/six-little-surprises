@@ -2509,36 +2509,22 @@ label:focus-visible {
   }
 }
 
-/* Увеличенная ёлка слева, позади котиков. */
-.pixel-tree {
+/* Ёлка крупнее, слева, позади котиков */
+.home-scene .pixel-tree {
   position: absolute;
   z-index: 1;
-  left: 8px;
+  top: auto;
   right: auto;
   bottom: 0;
+  left: 0;
 
   width: auto;
-  height: 92%;
-  max-width: 45%;
+  height: 100%;
+  max-width: none;
   max-height: none;
 
   object-fit: contain;
-  object-position: center bottom;
+  object-position: left bottom;
   image-rendering: pixelated;
   pointer-events: none;
-}
-
-@media (min-width: 600px) {
-  .pixel-tree {
-    left: 22px;
-    height: 94%;
-  }
-}
-
-@media (max-width: 360px) {
-  .pixel-tree {
-    left: 4px;
-    height: 86%;
-    max-width: 48%;
-  }
 }
