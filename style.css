@@ -1,11 +1,10 @@
 @font-face {
-  font-family: "Tiny5";
-  src: url("assets/fonts/Tiny5-Regular.woff2") format("woff2");
+  font-family: "Better VCR";
+  src: url("assets/fonts/Better%20VCR%206.1.woff") format("woff");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
-
 :root {
   --grey-brown: #442F2A;
   --cream: #FFF7EC;
@@ -16,10 +15,9 @@
   --eye-blue: #8AB9D1;
   --eye-green: #91AA73;
 
-  --font-body: "Tiny5", monospace;
-  --font-display: "Tiny5", monospace;
-  --font-pixel: "Tiny5", monospace;
-}
+--font-body: "Better VCR", monospace;
+--font-display: "Better VCR", monospace;
+--font-pixel: "Better VCR", monospace;}
 
 /* Базовые правила и доступность */
 
