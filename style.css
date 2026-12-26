@@ -2547,13 +2547,13 @@ label:focus-visible {
 @media (min-width: 600px) {
   .pixel-tree {
     right: 10%;
-    width: 158px;
+    width: 192px;
   }
 }
 
 @media (max-width: 360px) {
   .pixel-tree {
-    right: 34px;
-    width: 92px;
+    right: 74px;
+    width: 192px;
   }
 }
