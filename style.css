@@ -2538,3 +2538,22 @@ label:focus-visible {
     width: 76px;
   }
 }
+/* Увеличенная ёлка, сдвинутая левее. */
+.pixel-tree {
+  right: clamp(34px, 11%, 64px);
+  width: clamp(94px, 27vw, 150px);
+}
+
+@media (min-width: 600px) {
+  .pixel-tree {
+    right: 10%;
+    width: 158px;
+  }
+}
+
+@media (max-width: 360px) {
+  .pixel-tree {
+    right: 34px;
+    width: 92px;
+  }
+}
