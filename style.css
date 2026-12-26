@@ -2549,3 +2549,19 @@ label:focus-visible {
 .letter-personal-copy p + p {
   margin-top: 1rem;
 }
+
+.calendar-card.is-future {
+  position: relative;
+}
+
+.calendar-card.is-future::after {
+  content: "🔒";
+  position: absolute;
+  top: 0.45rem;
+  right: 0.55rem;
+  z-index: 1;
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+  font-size: 1rem;
+  line-height: 1;
+  pointer-events: none;
+}
