@@ -2494,7 +2494,7 @@ label:focus-visible {
 
 /* Немного опускаем спрайт котиков на главной странице. */
 .cat-pair-sprite--scene {
-  bottom: -79px;
+  bottom: -45px;
 }
 
 @media (min-width: 600px) {
