@@ -2499,12 +2499,12 @@ label:focus-visible {
 
 @media (min-width: 600px) {
   .cat-pair-sprite--scene {
-    bottom: -87px;
+    bottom: -45px;
   }
 }
 
 @media (max-width: 360px) {
   .cat-pair-sprite--scene {
-    bottom: -40px;
+    bottom: -45px;
   }
 }
