@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF7EC">
+  <title>Шесть маленьких сюрпризов — календарь 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+  <div class="snowfield" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="heart-field" aria-hidden="true">
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+  </div>
+
+  <header class="site-header site-header--home">
+    <a class="brand" href="index.html" aria-label="На главную — Шесть маленьких сюрпризов">
+      <span class="brand__mark" aria-hidden="true">♡</span>
+      <span>Шесть маленьких сюрпризов</span>
+    </a>
+    <span class="header-date">26—31 декабря 2026</span>
+  </header>
+
+  <main class="home-main">
+    <section class="home-hero" aria-labelledby="home-title">
+      <p class="eyebrow">АДВЕНТ-КАЛЕНДАРЬ · 2026</p>
+      <h1 class="home-title" id="home-title">
+        Шесть маленьких<br>
+        <span>сюрпризов</span>
+      </h1>
+      <p class="home-period">26—31 декабря 2026 года</p>
+    </section>
+
+    <section class="calendar-section" aria-labelledby="calendar-title">
+      <div class="section-heading">
+        <h2 id="calendar-title">Календарь подарков</h2>
+        <span class="section-heading__rule" aria-hidden="true"></span>
+      </div>
+
+      <!--
+        В каждой ячейке отображается только число.
+        Классы состояний можно назначать вручную.
+        Автоматической проверки даты и блокировки перехода нет.
+      -->
+      <nav class="calendar-grid" aria-label="Даты с 26 по 31 декабря 2026 года">
+        <a class="calendar-card is-available"
+           href="pages/letter.html"
+           aria-label="Открыть подарок за 26 декабря">
+          <span class="calendar-card__date">26</span>
+        </a>
+
+        <a class="calendar-card is-available"
+           href="pages/coupon.html"
+           aria-label="Открыть подарок за 27 декабря">
+          <span class="calendar-card__date">27</span>
+        </a>
+
+        <a class="calendar-card is-available"
+           href="pages/postcard.html"
+           aria-label="Открыть подарок за 28 декабря">
+          <span class="calendar-card__date">28</span>
+        </a>
+
+        <a class="calendar-card is-available"
+           href="pages/date.html"
+           aria-label="Открыть подарок за 29 декабря">
+          <span class="calendar-card__date">29</span>
+        </a>
+
+        <a class="calendar-card is-available"
+           href="pages/quiz.html"
+           aria-label="Открыть подарок за 30 декабря">
+          <span class="calendar-card__date">30</span>
+        </a>
+
+        <a class="calendar-card is-final"
+           href="pages/final.html"
+           aria-label="Открыть финальный подарок за 31 декабря">
+          <span class="calendar-card__date">31</span>
+        </a>
+      </nav>
+    </section>
+
+    <section class="music-player music-player--home"
+             aria-labelledby="main-track-title">
+      <div class="music-player__heading">
+        <span class="music-player__symbol" aria-hidden="true">♫</span>
+        <div>
+          <h2 id="main-track-title">Музыка главной страницы</h2>
+          <p>Главная тема · повтор</p>
+        </div>
+      </div>
+
+      <audio lang="ru" controls loop preload="none" aria-label="Главная музыкальная тема">
+        <source src="assets/music/main-theme.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает воспроизведение аудио.
+      </audio>
+      <p class="music-player__hint">Нажмите кнопку воспроизведения, чтобы включить музыку.</p>
+    </section>
+
+    <section class="home-scene"
+             aria-label="Два пиксельных котика сидят у камина и смотрят на MacBook">
+                 <span class="pixel-flame pixel-flame--one"></span>
+            <span class="pixel-flame pixel-flame--two"></span>
+            <span class="pixel-flame pixel-flame--three"></span>
+          </div>
+        </div>
+      </div>
+
+      <span class="cat-pair-sprite cat-pair-sprite--scene"
+      aria-hidden="true"></span>
+     
+      <span class="scene-heart scene-heart--one" aria-hidden="true"></span>
+      <span class="scene-heart scene-heart--two" aria-hidden="true"></span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Шесть маленьких сюрпризов · 2026</span>
+  </footer>
+</body>
+</html>

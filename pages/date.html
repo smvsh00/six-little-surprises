@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070D0D">
+  <title>Шесть маленьких сюрпризов — Приглашение на свидание</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="gift-page gift-page--goth">
+  <div class="snowfield" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="heart-field" aria-hidden="true">
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="На главную — Шесть маленьких сюрпризов">
+      <span class="brand__mark" aria-hidden="true">♡</span>
+      <span>Шесть маленьких сюрпризов</span>
+    </a>
+    <a class="back-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      <span>Календарь</span>
+    </a>
+  </header>
+
+  <main class="gift-main">
+    <div class="gift-hero">
+      <p class="gift-date">29 декабря 2026 · Подарок 4 из 6</p>
+      <h1>Приглашение на свидание</h1>
+    </div>
+
+    <section class="music-player music-player--gift"
+             aria-labelledby="day-track-title">
+      <div class="music-player__heading">
+        <span class="music-player__symbol" aria-hidden="true">♫</span>
+        <div>
+          <h2 id="day-track-title">Музыка подарка</h2>
+          <p>29 декабря · повтор</p>
+        </div>
+      </div>
+
+      <audio lang="ru" controls autoplay loop preload="none"
+             aria-label="Музыка подарка за 29 декабря">
+        <source src="../assets/music/day-29.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает воспроизведение аудио.
+      </audio>
+      <p class="music-player__hint">
+        Если музыка не включилась автоматически, нажмите кнопку воспроизведения.
+      </p>
+    </section>
+
+    <section class="content-card" aria-label="Область изображения приглашения">
+      <!--
+        Здесь будет готовое изображение приглашения.
+        Положите файл в assets/images/date/invitation.png и замените
+        пустую область изображением:
+        <img class="provided-artwork"
+             src="../assets/images/date/invitation.png"
+             alt="Приглашение на свидание">
+      -->
+      <a class="asset-frame"
+         id="date-art"
+         href="#date-zoom"
+         aria-label="Открыть приглашение в полном размере">
+        <div class="asset-placeholder asset-placeholder--invitation"
+             role="img"
+             aria-label="Место для готового изображения приглашения"></div>
+      </a>
+
+      <div class="caption-slot"
+           role="region"
+           aria-label="Место для дополнительной подписи к приглашению">
+        <!-- Добавьте подпись, если она понадобится. -->
+      </div>
+    </section>
+
+    <div class="asset-lightbox" id="date-zoom" aria-label="Просмотр приглашения">
+      <a class="asset-lightbox__backdrop"
+         href="#date-art"
+         aria-label="Закрыть полноразмерный просмотр"></a>
+
+      <figure class="asset-lightbox__figure">
+        <a class="asset-lightbox__close"
+           href="#date-art"
+           aria-label="Закрыть просмотр">×</a>
+
+        <!-- После получения изображения добавьте сюда полноразмерное приглашение. -->
+        <div class="asset-placeholder asset-placeholder--zoom asset-placeholder--zoom-wide"
+             role="img"
+             aria-label="Место для полноразмерного изображения приглашения"></div>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="gift-footer">
+    <div class="companion-vignette"
+         role="img"
+         aria-label="Белый и чёрный пиксельные котики">
+      <div class="companion-vignette"
+     role="img"
+     aria-label="Белый и чёрный пиксельные котики">
+  <span class="cat-pair-sprite cat-pair-sprite--vignette"
+        aria-hidden="true"></span>
+</div>
+    <a class="return-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      <span>На главную</span>
+    </a>
+  </footer>
+</body>
+</html>

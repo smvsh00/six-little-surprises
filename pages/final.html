@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070D0D">
+  <title>Шесть маленьких сюрпризов — Наш 2026 год</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="gift-page gift-page--final">
+  <div class="snowfield" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="heart-field" aria-hidden="true">
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="На главную — Шесть маленьких сюрпризов">
+      <span class="brand__mark" aria-hidden="true">♡</span>
+      <span>Шесть маленьких сюрпризов</span>
+    </a>
+    <a class="back-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      <span>Календарь</span>
+    </a>
+  </header>
+
+  <main class="gift-main">
+    <div class="final-decoration" aria-hidden="true"></div>
+
+    <div class="gift-hero">
+      <p class="gift-date">31 декабря 2026 · Подарок 6 из 6</p>
+      <h1>Наш 2026 год</h1>
+    </div>
+
+    <section class="music-player music-player--gift"
+             aria-labelledby="day-track-title">
+      <div class="music-player__heading">
+        <span class="music-player__symbol" aria-hidden="true">♫</span>
+        <div>
+          <h2 id="day-track-title">Музыка подарка</h2>
+          <p>31 декабря · повтор</p>
+        </div>
+      </div>
+
+      <audio lang="ru" controls autoplay loop preload="none"
+             aria-label="Музыка финального подарка">
+        <source src="../assets/music/day-31.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает воспроизведение аудио.
+      </audio>
+      <p class="music-player__hint">
+        Если музыка не включилась автоматически, нажмите кнопку воспроизведения.
+      </p>
+    </section>
+
+    <section class="content-card" aria-label="Личный текст и видео о 2026 годе">
+      <div class="video-intro-slot" role="region" aria-label="Место для личного вступления">
+        <!-- Добавьте сюда личный текст, когда он будет предоставлен. -->
+      </div>
+
+      <video class="final-video"
+             lang="ru"
+             controls
+             playsinline
+             preload="none"
+             aria-label="Видео о нашем 2026 годе">
+        <!--
+          После добавления файла assets/video/our-2026.mp4 вставьте:
+          <source src="../assets/video/our-2026.mp4" type="video/mp4">
+        -->
+        Ваш браузер не поддерживает воспроизведение видео.
+      </video>
+
+      <div class="video-resource-links"
+           aria-label="Ссылки для просмотра и скачивания видео">
+        <!--
+          Не добавляйте вымышленные ссылки.
+
+          После получения настоящего URL Яндекс Диска можно добавить:
+          <a class="video-action"
+             href="НАСТОЯЩАЯ_ССЫЛКА"
+             target="_blank"
+             rel="noopener">Смотреть на Яндекс Диске</a>
+
+          Для локального файла можно добавить:
+          <a class="video-action"
+             href="../assets/video/our-2026.mp4"
+             download>Скачать видео</a>
+        -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="gift-footer">
+    <div class="companion-vignette"
+     role="img"
+     aria-label="Белый и чёрный пиксельные котики">
+  <span class="cat-pair-sprite cat-pair-sprite--vignette"
+        aria-hidden="true"></span>
+</div>
+    <a class="return-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      <span>На главную</span>
+    </a>
+  </footer>
+</body>
+</html>

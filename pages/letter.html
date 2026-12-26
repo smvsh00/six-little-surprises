@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070D0D">
+  <title>Шесть маленьких сюрпризов — Письмо</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="gift-page gift-page--goth">
+  <div class="snowfield" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="heart-field" aria-hidden="true">
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+    <span class="pixel-heart"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="На главную — Шесть маленьких сюрпризов">
+      <span class="brand__mark" aria-hidden="true">♡</span>
+      <span>Шесть маленьких сюрпризов</span>
+    </a>
+    <a class="back-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      <span>Календарь</span>
+    </a>
+  </header>
+
+  <main class="gift-main">
+    <div class="gift-hero">
+      <p class="gift-date">26 декабря 2026 · Подарок 1 из 6</p>
+      <h1>Письмо</h1>
+    </div>
+
+    <section class="music-player music-player--gift"
+             aria-labelledby="day-track-title">
+      <div class="music-player__heading">
+        <span class="music-player__symbol" aria-hidden="true">♫</span>
+        <div>
+          <h2 id="day-track-title">Музыка подарка</h2>
+          <p>26 декабря · повтор</p>
+        </div>
+      </div>
+
+      <audio lang="ru" controls autoplay loop preload="none"
+             aria-label="Музыка подарка за 26 декабря">
+        <source src="../assets/music/day-26.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает воспроизведение аудио.
+      </audio>
+      <p class="music-player__hint">
+        Если музыка не включилась автоматически, нажмите кнопку воспроизведения.
+      </p>
+    </section>
+
+    <section class="content-card letter-experience"
+             aria-label="Интерактивный конверт с письмом">
+      <input class="visually-hidden"
+             type="checkbox"
+             id="letter-open"
+             aria-label="Открыть или закрыть конверт">
+
+      <div class="letter-scene" id="letter-art">
+        <div class="letter-envelope-art" aria-hidden="true">
+          <span class="letter-envelope-art__back"></span>
+          <span class="letter-envelope-art__front"></span>
+          <span class="letter-envelope-art__flap"></span>
+          <span class="letter-envelope-art__seal">♡</span>
+        </div>
+
+        <a class="lace-letter"
+           href="#letter-modal"
+           aria-label="Нажмите на письмо, чтобы прочитать его">
+          <span class="lace-letter__paper" aria-hidden="true">
+            <span class="lace-letter__seal">♡</span>
+            <span class="lace-letter__tap">Нажми, чтобы прочитать</span>
+          </span>
+        </a>
+      </div>
+
+      <label class="letter-envelope-trigger" for="letter-open">
+        <span class="letter-envelope-trigger__open">Открыть конверт</span>
+        <span class="letter-envelope-trigger__close">Закрыть конверт</span>
+      </label>
+    </section>
+
+    <div class="letter-modal" id="letter-modal">
+      <a class="letter-modal__backdrop"
+         href="#letter-art"
+         aria-label="Закрыть окно письма"></a>
+
+      <section class="letter-modal__panel"
+               role="dialog"
+               aria-modal="true"
+               aria-labelledby="letter-modal-title">
+
+        <header class="letter-modal__header">
+          <h2 class="letter-modal__title" id="letter-modal-title">Письмо</h2>
+          <a class="letter-modal__close"
+             href="#letter-art"
+             aria-label="Закрыть письмо">×</a>
+        </header>
+
+        <div class="letter-modal__scroll"
+             role="region"
+             aria-label="Текст письма">
+          <div class="letter-personal-copy">
+            <!-- Вставьте сюда личный текст письма. -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="gift-footer">
+    <div class="companion-vignette"
+     role="img"
+     aria-label="Белый и чёрный пиксельные котики">
+  <span class="cat-pair-sprite cat-pair-sprite--vignette"
+        aria-hidden="true"></span>
+</div>
+    <a class="return-link" href="../index.html">
+      <span aria-hidden="true">←</span>
+      <span>На главную</span>
+    </a>
+  </footer>
+</body>
+</html>
