@@ -2776,3 +2776,58 @@ button.coupon-download {
 .quiz-intro-slot > p {
   margin: 0;
 }
+
+/* Подсчёт результата квиза */
+.quiz-score-area {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(68, 47, 42, 0.23);
+}
+
+.quiz-submit {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid var(--noir);
+  border-radius: 999px;
+  color: var(--cream);
+  background: var(--grey-brown);
+  font-family: var(--font-pixel);
+  font-size: 0.72rem;
+  cursor: pointer;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.quiz-submit:hover {
+  color: var(--noir);
+  background: var(--blush);
+  transform: translateY(-2px);
+}
+
+.quiz-submit:focus-visible {
+  outline: 3px solid var(--blush);
+  outline-offset: 4px;
+}
+
+.quiz-result {
+  width: 100%;
+  min-height: 2.8rem;
+  margin: 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(245, 203, 215, 0.66);
+  border-radius: 10px;
+  color: var(--cream);
+  background: var(--noir);
+  font-family: var(--font-pixel);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  text-align: center;
+}
