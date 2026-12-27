@@ -2563,3 +2563,179 @@ label:focus-visible {
   line-height: 1;
   pointer-events: none;
 }
+/* Купоны на странице купона */
+.coupon-section {
+  margin: 1.4rem auto 0;
+}
+
+.coupon-section__heading {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.coupon-section__heading h2 {
+  margin: 0;
+  color: var(--grey-brown);
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 6vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.coupon-section__all {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.coupon-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.coupon-entry {
+  display: grid;
+  min-width: 0;
+  gap: 0.45rem;
+}
+
+.coupon-ticket {
+  display: grid;
+  min-height: 132px;
+  grid-template-columns: minmax(0, 1fr) 76px;
+  overflow: hidden;
+  border: 1px solid var(--grey-brown);
+  border-radius: 18px;
+  color: var(--grey-brown);
+  background: var(--blush);
+  box-shadow: 0 8px 20px rgba(68, 47, 42, 0.1);
+}
+
+.coupon-ticket__main {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem 1.2rem;
+}
+
+.coupon-ticket__number {
+  color: rgba(68, 47, 42, 0.76);
+  font-family: var(--font-pixel);
+  font-size: 0.62rem;
+  letter-spacing: 0.05em;
+}
+
+.coupon-ticket__title {
+  margin: 0.3rem 0 0.2rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 4vw, 1.65rem);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.coupon-ticket__caption {
+  margin: 0;
+  font-family: var(--font-pixel);
+  font-size: 0.68rem;
+  line-height: 1.4;
+}
+
+.coupon-ticket__extra {
+  margin: 0.35rem 0 0;
+  font-size: 0.75rem;
+}
+
+.coupon-ticket__stub {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-left: 1px dashed rgba(68, 47, 42, 0.62);
+  background: rgba(255, 247, 236, 0.4);
+}
+
+.coupon-ticket__stub::before {
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(68, 47, 42, 0.34);
+  border-radius: 10px;
+  content: "";
+}
+
+.coupon-ticket__mark {
+  position: relative;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--grey-brown);
+  border-radius: 50%;
+  color: var(--grey-brown);
+  background: var(--cream);
+  font-size: 1.45rem;
+  line-height: 1;
+}
+
+.coupon-download {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  justify-self: end;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--grey-brown);
+  border-radius: 999px;
+  color: var(--grey-brown);
+  background: var(--cream);
+  font-family: var(--font-pixel);
+  font-size: 0.62rem;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.coupon-download:hover {
+  color: var(--noir);
+  background: var(--blush);
+  transform: translateY(-2px);
+}
+
+.coupon-download--all {
+  color: var(--cream);
+  background: var(--grey-brown);
+}
+
+.coupon-download--all:hover {
+  color: var(--noir);
+  background: var(--blush);
+}
+
+@media (max-width: 480px) {
+  .coupon-ticket {
+    min-height: 116px;
+    grid-template-columns: minmax(0, 1fr) 58px;
+  }
+
+  .coupon-ticket__main {
+    padding: 0.85rem;
+  }
+
+  .coupon-ticket__title {
+    font-size: clamp(1rem, 5vw, 1.35rem);
+  }
+
+  .coupon-ticket__caption {
+    font-size: 0.6rem;
+  }
+
+  .coupon-entry > .coupon-download {
+    justify-self: stretch;
+  }
+
+  .coupon-section__all .coupon-download {
+    width: 100%;
+  }
+}
