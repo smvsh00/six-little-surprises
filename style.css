@@ -2772,3 +2772,7 @@ button.coupon-download {
     justify-self: stretch;
   }
 }
+
+.quiz-intro-slot > p {
+  margin: 0;
+}
