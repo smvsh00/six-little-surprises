@@ -7,7 +7,252 @@
   <title>Квиз — Шесть маленьких сюрпризов</title>
   <link rel="stylesheet" href="../style.css">
 </head>
+<script>
+(() => {
+  function initQuiz() {
+    const quiz = document.querySelector(".quiz-card");
 
+    if (!quiz) {
+      console.error("Квиз не найден: проверь класс .quiz-card в HTML.");
+      return;
+    }
+
+    let scoreArea = quiz.querySelector(".quiz-score-area");
+
+    if (!scoreArea) {
+      scoreArea = document.createElement("div");
+      scoreArea.className = "quiz-score-area";
+      quiz.append(scoreArea);
+    }
+
+    let button =
+      quiz.querySelector("#quiz-check") ||
+      quiz.querySelector(".quiz-submit");
+
+    if (!button) {
+      button = document.createElement("button");
+      button.type = "button";
+      button.id = "quiz-check";
+      button.className = "quiz-submit";
+      button.textContent = "Проверить ответы";
+      scoreArea.append(button);
+    }
+
+    let result =
+      quiz.querySelector("#quiz-result") ||
+      quiz.querySelector(".quiz-result");
+
+    if (!result) {
+      result = document.createElement("p");
+      result.id = "quiz-result";
+      result.className = "quiz-result";
+      result.setAttribute("role", "status");
+      result.setAttribute("aria-live", "polite");
+      result.textContent =
+        "Выбери ответы и нажми кнопку, чтобы узнать результат.";
+      scoreArea.append(result);
+    }
+
+    let compliment = quiz.querySelector("#quiz-compliment");
+
+    if (!compliment) {
+      compliment = document.createElement("p");
+      compliment.id = "quiz-compliment";
+      compliment.className = "quiz-compliment";
+      compliment.hidden = true;
+      compliment.setAttribute("aria-live", "polite");
+      scoreArea.append(compliment);
+    }
+
+    const correctAnswers = {
+      q01: ["vkusno"],
+      q02: ["avatar"],
+      q03: ["bebiborn"],
+      q04: ["baikal"],
+      q05: ["mikki-17"],
+      q06: ["8"],
+      q07: ["proekt"],
+      q08: ["fo-mi"],
+      q09: ["siren-mishka-shokolad"],
+      q10: ["velosiped"],
+      q11: ["final-chm"],
+      q12: ["chelovek-pauk"],
+      q13: ["listvyanka"],
+      q14: ["banana-a", "banana-b", "banana-c"],
+      q15: ["16-october"],
+      q16: ["4am"],
+
+      /* ♾️ — правильный ответ на подвох, но такого варианта выбрать нельзя. */
+      q17: ["infinity"]
+    };
+
+    const correctLabels = {
+      q01: "вкусно и точка",
+      q02: "аватар",
+      q03: "бебиборн",
+      q04: "на Байкале",
+      q05: "микки 17",
+      q06: "на 8",
+      q07: "проект: конец света",
+      q08: "в фо ми",
+      q09: "с сиренью, мишкой и шоколадкой",
+      q10: "на велосипеде",
+      q11: "финал чм",
+      q12: "человек-паук",
+      q13: "на Листвянке",
+      q14: "с бананом",
+      q15: "16 октября",
+      q16: "до 4 утра",
+      q17: "♾️"
+    };
+
+    const compliments = [
+      "умничка!",
+      "молодчинка!",
+      "все ты знаешь",
+      "ты ж моя лапочка"
+    ];
+
+    function clearResult() {
+      quiz.querySelectorAll(".quiz-question-feedback").forEach((item) => {
+        item.remove();
+      });
+
+      quiz.querySelectorAll(".quiz-option__body").forEach((item) => {
+        item.classList.remove("is-correct", "is-incorrect");
+      });
+
+      result.textContent =
+        "Выбери ответы и нажми кнопку, чтобы узнать результат.";
+
+      compliment.hidden = true;
+      compliment.classList.remove("is-visible");
+    }
+
+    quiz.addEventListener("change", (event) => {
+      if (event.target.matches('input[type="radio"]')) {
+        clearResult();
+      }
+    });
+
+    button.addEventListener("click", (event) => {
+      event.preventDefault();
+
+      let points = 0;
+      let answered = 0;
+
+      quiz.querySelectorAll(".quiz-question").forEach((question) => {
+        const firstInput = question.querySelector('input[type="radio"]');
+
+        if (!firstInput) {
+          return;
+        }
+
+        const questionName = firstInput.name;
+        const acceptedValues = correctAnswers[questionName] || [];
+        const selected = question.querySelector('input[type="radio"]:checked');
+
+        question.querySelectorAll(".quiz-option__body").forEach((body) => {
+          body.classList.remove("is-correct", "is-incorrect");
+        });
+
+        let feedback = question.querySelector(".quiz-question-feedback");
+
+        if (!feedback) {
+          feedback = document.createElement("p");
+          feedback.className = "quiz-question-feedback";
+          feedback.setAttribute("aria-live", "polite");
+
+          const disclosure = question.querySelector(".answer-disclosure");
+
+          if (disclosure) {
+            disclosure.insertAdjacentElement("afterend", feedback);
+          } else {
+            question.append(feedback);
+          }
+        }
+
+        feedback.classList.remove("is-correct", "is-incorrect");
+
+        if (!selected) {
+          feedback.textContent = "Ответ пока не выбран.";
+          continue;
+        }
+
+        answered += 1;
+
+        const selectedBody = selected
+          .closest(".quiz-option")
+          ?.querySelector(".quiz-option__body");
+
+        if (acceptedValues.includes(selected.value)) {
+          points += 1;
+
+          if (selectedBody) {
+            selectedBody.classList.add("is-correct");
+          }
+
+          feedback.classList.add("is-correct");
+          feedback.textContent = "Верно!";
+        } else {
+          if (selectedBody) {
+            selectedBody.classList.add("is-incorrect");
+          }
+
+          question.querySelectorAll('input[type="radio"]').forEach((input) => {
+            if (!acceptedValues.includes(input.value)) {
+              return;
+            }
+
+            const correctBody = input
+              .closest(".quiz-option")
+              ?.querySelector(".quiz-option__body");
+
+            if (correctBody) {
+              correctBody.classList.add("is-correct");
+            }
+          });
+
+          feedback.classList.add("is-incorrect");
+          feedback.textContent =
+            `Неверно. Правильный ответ: ${correctLabels[questionName] || "—"}.`;
+        }
+      });
+
+      const total = Object.keys(correctAnswers).length;
+      const unanswered = total - answered;
+
+      let message = `Правильных ответов: ${points} из ${total}.`;
+
+      if (unanswered > 0) {
+        message += ` Без ответа осталось: ${unanswered}.`;
+      }
+
+      result.textContent = message;
+
+      if (points > 0) {
+        const randomCompliment =
+          compliments[Math.floor(Math.random() * compliments.length)];
+
+        compliment.textContent = randomCompliment;
+        compliment.hidden = false;
+        compliment.classList.remove("is-visible");
+        void compliment.offsetWidth;
+        compliment.classList.add("is-visible");
+      } else {
+        compliment.hidden = true;
+        compliment.classList.remove("is-visible");
+      }
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initQuiz, { once: true });
+  } else {
+    initQuiz();
+  }
+})();
+</script>
 <body class="gift-page--blush">
   <div class="snowfield" aria-hidden="true">
     <span></span><span></span><span></span><span></span>
