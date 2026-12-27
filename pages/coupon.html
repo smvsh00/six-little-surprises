@@ -2,16 +2,22 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FFF7EC">
-  <title>Шесть маленьких сюрпризов — Купон</title>
+  <title>Купоны — Шесть маленьких сюрпризов</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 
-<body class="gift-page gift-page--soft">
+<body class="gift-page--soft">
   <div class="snowfield" aria-hidden="true">
-    <span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
   </div>
 
   <div class="heart-field" aria-hidden="true">
@@ -21,232 +27,332 @@
   </div>
 
   <header class="site-header">
-    <a class="brand" href="../index.html" aria-label="На главную — Шесть маленьких сюрпризов">
+    <a class="brand" href="../index.html">
       <span class="brand__mark" aria-hidden="true">♡</span>
       <span>Шесть маленьких сюрпризов</span>
     </a>
-    <a class="back-link" href="../index.html">
-      <span aria-hidden="true">←</span>
-      <span>Календарь</span>
-    </a>
+    <span class="header-date">27 декабря</span>
   </header>
 
   <main class="gift-main">
-    <div class="gift-hero">
-      <p class="gift-date">27 декабря 2026 · Подарок 2 из 6</p>
-      <h1>Купон</h1>
-    </div>
+    <section class="gift-hero" aria-labelledby="coupon-page-title">
+      <p class="gift-date">27 декабря</p>
+      <h1 id="coupon-page-title">Купоны</h1>
+    </section>
 
-    <section class="music-player music-player--gift"
-             aria-labelledby="day-track-title">
+    <section class="music-player music-player--gift" aria-labelledby="music-heading">
       <div class="music-player__heading">
         <span class="music-player__symbol" aria-hidden="true">♫</span>
         <div>
-          <h2 id="day-track-title">Музыка подарка</h2>
-          <p>27 декабря · повтор</p>
+          <h2 id="music-heading">Музыка для этого дня</h2>
+          <p>Трек к 27 декабря</p>
         </div>
       </div>
 
-      <audio lang="ru" controls autoplay loop preload="none"
-             aria-label="Музыка подарка за 27 декабря">
+      <audio
+        controls
+        autoplay
+        loop
+        preload="metadata"
+        aria-label="Музыкальный трек к 27 декабря"
+      >
         <source src="../assets/music/day-27.mp3" type="audio/mpeg">
         Ваш браузер не поддерживает воспроизведение аудио.
       </audio>
+
       <p class="music-player__hint">
-        Если музыка не включилась автоматически, нажмите кнопку воспроизведения.
+        Если музыка не запустилась автоматически, включи её кнопкой плеера.
       </p>
     </section>
 
-    <section class="content-card" aria-label="Область изображения купона">
-      <!--
-        Здесь будет готовое изображение купона.
-        Положите файл в assets/images/coupon/coupon.png и замените
-        пустую область изображением:
-        <img class="provided-artwork"
-             src="../assets/images/coupon/coupon.png"
-             alt="Подарочный купон">
-      -->
-      <a class="asset-frame"
-         id="coupon-art"
-         href="#coupon-zoom"
-         aria-label="Открыть изображение купона в полном размере">
-        <div class="asset-placeholder asset-placeholder--portrait"
-             role="img"
-             aria-label="Место для готового изображения купона"></div>
-      </a>
+    <section class="content-card coupon-section" aria-labelledby="coupon-section-title">
+      <header class="coupon-section__heading">
+        <h2 id="coupon-section-title">Купоны для тебя</h2>
+      </header>
 
-      <div class="caption-slot"
-           role="region"
-           aria-label="Место для дополнительной подписи к купону">
-        <!-- Добавьте подпись, если она понадобится. -->
+      <div class="coupon-section__all">
+        <button
+          type="button"
+          class="coupon-download coupon-download--all"
+          data-download-all
+          data-html2canvas-ignore
+        >
+          Скачать все купоны одним JPEG
+        </button>
+      </div>
+
+      <div class="coupon-list">
+        <article class="coupon-entry" data-coupon-file="coupon-01-hugs.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 01</span>
+              <h3 class="coupon-ticket__title">Долгие обнимашки</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-02-massage.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 02</span>
+              <h3 class="coupon-ticket__title">Массажик</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-03-sweet.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 03</span>
+              <h3 class="coupon-ticket__title">Любая сладость</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-04-walk.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 04</span>
+              <h3 class="coupon-ticket__title">Прогулочка</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-05-cinema.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 05</span>
+              <h3 class="coupon-ticket__title">Поход в кино</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-06-dinner.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 06</span>
+              <h3 class="coupon-ticket__title">Самый вкусный ужин</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-07-kisses.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 07</span>
+              <h3 class="coupon-ticket__title">Миллион поцелуев</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-08-yes-day.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 08</span>
+              <h3 class="coupon-ticket__title">Весь день только «да»</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-09-spa.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 09</span>
+              <h3 class="coupon-ticket__title">Спа вечер</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
+
+        <article class="coupon-entry" data-coupon-file="coupon-10-secret.jpg">
+          <div class="coupon-ticket">
+            <div class="coupon-ticket__main">
+              <span class="coupon-ticket__number">Купон № 10</span>
+              <h3 class="coupon-ticket__title">Купон на запретности, секретности</h3>
+              <p class="coupon-ticket__caption">используйте в любое время</p>
+              <p class="coupon-ticket__extra">(такое в слух не говорят)</p>
+            </div>
+            <div class="coupon-ticket__stub" aria-hidden="true">
+              <span class="coupon-ticket__mark">♡</span>
+            </div>
+          </div>
+          <button type="button" class="coupon-download" data-download-coupon data-html2canvas-ignore>
+            Скачать JPEG
+          </button>
+        </article>
       </div>
     </section>
-
-    <div class="asset-lightbox" id="coupon-zoom" aria-label="Просмотр купона">
-      <a class="asset-lightbox__backdrop"
-         href="#coupon-art"
-         aria-label="Закрыть полноразмерный просмотр"></a>
-
-      <figure class="asset-lightbox__figure">
-        <a class="asset-lightbox__close"
-           href="#coupon-art"
-           aria-label="Закрыть просмотр">×</a>
-
-        <!-- После получения купона добавьте сюда его полноразмерное изображение. -->
-        <div class="asset-placeholder asset-placeholder--zoom"
-             role="img"
-             aria-label="Место для полноразмерного изображения купона"></div>
-      </figure>
-    </div>
-    <section class="content-card coupon-section" aria-labelledby="coupon-section-title">
-  <header class="coupon-section__heading">
-    <h2 id="coupon-section-title">Купоны для тебя</h2>
-  </header>
-
-  <div class="coupon-section__all">
-    <a
-      class="coupon-download coupon-download--all"
-      href="../assets/images/coupon/coupons-all.jpg"
-      download="coupons-all.jpg"
-    >Скачать все купоны одной картинкой</a>
-  </div>
-
-  <div class="coupon-list">
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 01</span>
-          <h3 class="coupon-ticket__title">Долгие обнимашки</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-01-hugs.jpg" download="coupon-01-hugs.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 02</span>
-          <h3 class="coupon-ticket__title">Массажик</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-02-massage.jpg" download="coupon-02-massage.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 03</span>
-          <h3 class="coupon-ticket__title">Любая сладость</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-03-sweet.jpg" download="coupon-03-sweet.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 04</span>
-          <h3 class="coupon-ticket__title">Прогулочка</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-04-walk.jpg" download="coupon-04-walk.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 05</span>
-          <h3 class="coupon-ticket__title">Поход в кино</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-05-cinema.jpg" download="coupon-05-cinema.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 06</span>
-          <h3 class="coupon-ticket__title">Самый вкусный ужин</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-06-dinner.jpg" download="coupon-06-dinner.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 07</span>
-          <h3 class="coupon-ticket__title">Миллион поцелуев</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-07-kisses.jpg" download="coupon-07-kisses.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 08</span>
-          <h3 class="coupon-ticket__title">Весь день только «да»</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-08-yes-day.jpg" download="coupon-08-yes-day.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 09</span>
-          <h3 class="coupon-ticket__title">Спа вечер</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-09-spa.jpg" download="coupon-09-spa.jpg">Скачать JPEG</a>
-    </article>
-
-    <article class="coupon-entry">
-      <div class="coupon-ticket">
-        <div class="coupon-ticket__main">
-          <span class="coupon-ticket__number">Купон № 10</span>
-          <h3 class="coupon-ticket__title">Купон на запретности, секретности</h3>
-          <p class="coupon-ticket__caption">используйте в любое время</p>
-          <p class="coupon-ticket__extra">(такое вслух не говорят)</p>
-        </div>
-        <div class="coupon-ticket__stub" aria-hidden="true"><span class="coupon-ticket__mark">♡</span></div>
-      </div>
-      <a class="coupon-download" href="../assets/images/coupon/coupon-10-secret.jpg" download="coupon-10-secret.jpg">Скачать JPEG</a>
-    </article>
-  </div>
-</section>
   </main>
 
   <footer class="gift-footer">
-    <div class="companion-vignette"
-     role="img"
-     aria-label="Белый и чёрный пиксельные котики">
-  <span class="cat-pair-sprite cat-pair-sprite--vignette"
-        aria-hidden="true"></span>
-</div>
-    <a class="return-link" href="../index.html">
-      <span aria-hidden="true">←</span>
-      <span>На главную</span>
-    </a>
+    <div class="companion-vignette" aria-hidden="true">
+      <span class="cat-pair-sprite cat-pair-sprite--vignette"></span>
+    </div>
+    <a class="return-link" href="../index.html">← На главную</a>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script>
+    (() => {
+      const couponList = document.querySelector(".coupon-list");
+
+      if (!couponList) {
+        return;
+      }
+
+      async function renderCoupon(element) {
+        if (typeof window.html2canvas !== "function") {
+          throw new Error("Не загрузилась библиотека создания изображения.");
+        }
+
+        if (document.fonts && document.fonts.ready) {
+          await document.fonts.ready;
+        }
+
+        return window.html2canvas(element, {
+          scale: 2,
+          backgroundColor: "#FFF7EC",
+          useCORS: true,
+          logging: false,
+          ignoreElements: (node) =>
+            node.hasAttribute("data-html2canvas-ignore")
+        });
+      }
+
+      function saveAsJpeg(canvas, filename) {
+        return new Promise((resolve, reject) => {
+          canvas.toBlob((blob) => {
+            if (!blob) {
+              reject(new Error("Не получилось создать JPEG."));
+              return;
+            }
+
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+
+            window.setTimeout(() => URL.revokeObjectURL(url), 10000);
+            resolve();
+          }, "image/jpeg", 0.95);
+        });
+      }
+
+      async function downloadFromButton(button, action) {
+        const originalText = button.textContent.trim();
+        button.disabled = true;
+        button.textContent = "Готовим JPEG…";
+
+        try {
+          await action();
+          button.textContent = "Готово";
+        } catch (error) {
+          console.error(error);
+          button.textContent = "Ошибка";
+          alert("Не удалось создать JPEG. Проверь подключение к интернету и попробуй ещё раз.");
+        } finally {
+          window.setTimeout(() => {
+            button.disabled = false;
+            button.textContent = originalText;
+          }, 1500);
+        }
+      }
+
+      document.querySelectorAll("[data-download-coupon]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const entry = button.closest(".coupon-entry");
+          const ticket = entry && entry.querySelector(".coupon-ticket");
+
+          if (!entry || !ticket) {
+            return;
+          }
+
+          const filename = entry.dataset.couponFile || "coupon.jpg";
+
+          downloadFromButton(button, async () => {
+            const canvas = await renderCoupon(ticket);
+            await saveAsJpeg(canvas, filename);
+          });
+        });
+      });
+
+      const allButton = document.querySelector("[data-download-all]");
+
+      if (allButton) {
+        allButton.addEventListener("click", () => {
+          downloadFromButton(allButton, async () => {
+            const canvas = await renderCoupon(couponList);
+            await saveAsJpeg(canvas, "all-coupons.jpg");
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
